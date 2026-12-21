@@ -5,15 +5,6 @@
   <img src="https://github-profile-trophy.vercel.app/?username=anshulsharma-11" alt="My Portfolio AnshulSharma-11" />
   </a>
 </p>
-
-- 🔭 I’m currently working on<br>
-[E-commerce project](https://github.com/AnshulSharma-11/fullstack-E-commerce)<BR>
-[ORGPLUSE](https://github.com/AnshulSharma-11/ORGpluse)<BR>
-[TaxWise](https://github.com/AnshulSharma-11/TaxWise)
-
-
-- 🌱 I’m currently learning **spring tools**
-
 - 📫 How to reach me **anshulsharma10290@gmail.con**
 
 <h3 align="left">Connect with me:</h3>
